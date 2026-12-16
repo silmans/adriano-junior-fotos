@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Marca Adriano Júnior">
+  <rect width="64" height="64" rx="12" fill="#14110E"/>
+  <g fill="none" stroke="#D3B689" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="23.4" stroke-width="0.9" opacity="0.85"/>
+    <path d="M32 19 23.5 41" stroke-width="1.7"/>
+    <path d="M32 19 39.5 40v3.2c0 2.5-1.9 3.6-4 2.6" stroke-width="1.7"/>
+    <path d="M27.1 33.6h9.6" stroke-width="1.7"/>
+  </g>
+</svg>

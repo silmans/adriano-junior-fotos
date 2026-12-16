@@ -1,0 +1,27 @@
+# Dependências
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Banco local e uploads (em produção usamos Vercel Blob)
+data/site.json
+data/.secret
+public/uploads/
+
+# Ambiente
+.env
+.env.local
+.env*.local
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+.vercel
+
+.vercel
+.env*

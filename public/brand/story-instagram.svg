@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#14110E"/>
+  <rect x="52" y="52" width="976" height="1816" fill="none" stroke="#B08B55" stroke-width="2" opacity="0.55"/>
+  <g transform="translate(460,360) scale(2.5)" fill="none" stroke="#D3B689" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="30.4" stroke-width="0.9" opacity="0.9"/>
+    <path d="M32 14.5 19 46.5" stroke-width="2.1"/>
+    <path d="M32 14.5 43 43v4.6c0 3.5-2.6 5-5.6 3.6" stroke-width="2.1"/>
+    <path d="M25 35h13.5" stroke-width="2.1"/>
+    <circle cx="49.5" cy="18.5" r="1.4" fill="#D3B689" stroke="none"/>
+  </g>
+  <text x="540" y="900" text-anchor="middle" font-family="Jost, 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="9" fill="#D3B689">FOTOGRAFIA AUTORAL</text>
+  <text x="540" y="1030" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="96" font-weight="300" fill="#F8F4ED">Histórias reais,</text>
+  <text x="540" y="1145" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="96" font-weight="300" font-style="italic" fill="#D3B689">memórias que ficam.</text>
+  <rect x="500" y="1235" width="80" height="1.5" fill="#B08B55" opacity="0.8"/>
+  <text x="540" y="1640" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="6" fill="#F8F4ED">ADRIANO JÚNIOR</text>
+  <text x="540" y="1700" text-anchor="middle" font-family="Jost, 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="7" fill="#F8F4ED" opacity="0.7">@ADRIANOJUNIORFOTOS</text>
+  <text x="540" y="1760" text-anchor="middle" font-family="Jost, 'Segoe UI', Arial, sans-serif" font-size="18" letter-spacing="5" fill="#D3B689">CASAMENTOS · ENSAIOS · 15 ANOS</text>
+</svg>

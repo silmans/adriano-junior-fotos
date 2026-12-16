@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96mm" height="56mm" viewBox="0 0 96 56">
+  <rect width="96" height="56" fill="#14110E"/>
+  <rect x="5.5" y="5.5" width="85" height="45" fill="none" stroke="#B08B55" stroke-width="0.25" opacity="0.8"/>
+  <g transform="translate(38.4,8.8) scale(0.3)" fill="none" stroke="#D3B689" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="32" cy="32" r="30.4" stroke-width="0.9" opacity="0.9"/>
+    <path d="M32 14.5 19 46.5" stroke-width="2.1"/>
+    <path d="M32 14.5 43 43v4.6c0 3.5-2.6 5-5.6 3.6" stroke-width="2.1"/>
+    <path d="M25 35h13.5" stroke-width="2.1"/>
+    <circle cx="49.5" cy="18.5" r="1.4" fill="#D3B689" stroke="none"/>
+  </g>
+  <text x="48" y="38.6" text-anchor="middle" font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif" font-size="3.8" font-weight="500" letter-spacing="0.52" fill="#F8F4ED">ADRIANO JÚNIOR</text>
+  <text x="48" y="44" text-anchor="middle" font-family="Jost, 'Segoe UI', Arial, sans-serif" font-size="1.1" font-weight="400" letter-spacing="1.02" fill="#D3B689">FOTOGRAFIA</text>
+</svg>

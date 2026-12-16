@@ -1,0 +1,22 @@
+{
+  "name": "adriano-junior-fotografia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site, catálogo digital e kit de marca do fotógrafo Adriano Júnior",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "brand": "node scripts/build-brand.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "next": "15.5.31",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
