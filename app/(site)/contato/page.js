@@ -96,7 +96,7 @@ export default async function ContatoPage() {
               <div className="contact-note" style={{ marginTop: 28 }}>
                 <h3>Atendimento</h3>
                 <p>
-                  Segunda a sexta, das 9h às 18h. Sábados e domingos são reservados para ensaios e
+                  Segunda a sexta, das 8h às 19h. Sábados e domingos são reservados para ensaios e
                   casamentos — se eu estiver em evento, respondo na segunda.
                 </p>
                 <Link href="/orcamento">Enviar um pedido detalhado →</Link>
