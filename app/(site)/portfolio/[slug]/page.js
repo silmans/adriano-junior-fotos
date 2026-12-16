@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   return {
     title: album.name,
     description: album.description,
-    alternates: { canonical: `/portfolio/${album.slug}` },
+    alternates: { canonical: `/portfolio/${album.slug || album.id}` },
     openGraph: {
       title: `${album.name} · Adriano Júnior Fotografia`,
       description: album.description,
@@ -67,7 +67,7 @@ export default async function AlbumPage({ params }) {
               Voltar ao portfólio
             </Link>
             {next && (
-              <Link href={`/portfolio/${next.slug}`} className="link-arrow">
+              <Link href={`/portfolio/${next.slug || next.id}`} className="link-arrow">
                 Próximo: {next.name}
               </Link>
             )}

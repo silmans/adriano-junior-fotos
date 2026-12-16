@@ -40,7 +40,7 @@ export default async function PortfolioPage() {
         <div className="container">
           <div className="album-cards">
             {albums.map((album) => (
-              <Link href={`/portfolio/${album.slug}`} className="album-card" key={album.id}>
+              <Link href={`/portfolio/${album.slug || album.id}`} className="album-card" key={album.id}>
                 <div className="album-card-media">
                   <span className="album-card-tag">{album.photos.length} fotos</span>
                   <Image

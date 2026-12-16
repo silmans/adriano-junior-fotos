@@ -321,7 +321,7 @@ export default function PortfolioManager({ initialAlbums }) {
                 {album.visible === false && <span className="badge is-off">Oculto</span>}
               </h2>
               <p>
-                /portfolio/{album.slug} · {album.photos.length} foto(s)
+                /portfolio/{album.slug || album.id} · {album.photos.length} foto(s)
               </p>
             </div>
             <div className="album-admin-actions">

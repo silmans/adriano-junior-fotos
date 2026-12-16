@@ -209,7 +209,7 @@ export default async function HomePage() {
 
           <div className="album-list">
             {albums.map((album, index) => (
-              <Link href={`/portfolio/${album.slug}`} className="album-row" key={album.id}>
+              <Link href={`/portfolio/${album.slug || album.id}`} className="album-row" key={album.id}>
                 <span className="album-index">{String(index + 1).padStart(2, '0')}</span>
                 <span className="album-name">{album.name}</span>
                 <span className="album-subtitle">{album.subtitle}</span>

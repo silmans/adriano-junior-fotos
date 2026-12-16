@@ -16,7 +16,7 @@ export default async function sitemap() {
   const albums = db.albums
     .filter((album) => album.visible !== false)
     .map((album) => ({
-      url: `${base}/portfolio/${album.slug}`,
+      url: `${base}/portfolio/${album.slug || album.id}`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
