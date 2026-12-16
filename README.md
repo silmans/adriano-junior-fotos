@@ -66,7 +66,7 @@ Para começar do zero, apague `data/site.json` — o conteúdo inicial é recria
 
 ## Publicando na Vercel
 
-> **Publicado:** https://adriano-junior-fotos.vercel.app — projeto `silmans/adriano-junior-fotos`, região `gru1` (São Paulo), com Vercel Blob conectado (`BLOB_READ_WRITE_TOKEN`), `SESSION_SECRET` e `NEXT_PUBLIC_SITE_URL` configurados.
+> **Publicado:** https://adrianofotos.vercel.app — projeto `silmans/adriano-junior-fotos`, região `gru1` (São Paulo), com Vercel Blob conectado (`BLOB_READ_WRITE_TOKEN`), `SESSION_SECRET` e `NEXT_PUBLIC_SITE_URL` configurados.
 >
 > O código também está no GitHub (repositório privado `silmans/adriano-junior-fotos`), conectado a este projeto na Vercel: **todo `git push` na branch `main` gera um deploy automático em produção**. Também é possível publicar manualmente com `vercel.cmd deploy --prod` (ou `npx vercel --prod`).
 
